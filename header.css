@@ -1,0 +1,71 @@
+.header{
+    display: flex;
+    height: 80px;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    right: 0;
+    /*border-bottom: solid rgb(232, 232, 232);*/
+    border-bottom-width: 1px;
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    backdrop-filter: blur(10px);
+    background-color: rgba(255,255,255,0.7);
+}
+.left-section{
+    display: flex;
+}
+
+.logo{
+    height: 60px;
+}
+.logo-text{
+    font-weight: bold;
+   
+    font-size:20px ;
+    
+    
+}
+.right-section{
+    display:flex;
+    width:600px;
+    justify-content:space-between
+}
+.button-1{
+    
+    padding: 10px;
+    border-radius: 18px;
+    color: rgb(142, 142, 142) ;
+    font-weight: 600;
+    border: none;
+    transition: all 0.2s ;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    background-color: rgba(255,255,255,0.7);
+}
+.button-1:hover{
+    background-color:rgb(242, 240, 240) ;
+    color: rgb(92, 92, 228);
+
+}
+.book-button{
+    font-size: 16px ;
+    font-weight: bold;
+    color:white;
+    background-color: rgb(92, 92, 228) ;
+    border: none;
+    border-radius: 12px;
+    padding-left: 20px;
+    padding-right: 20px;
+    transition: all 0.2s ;
+    cursor: pointer;
+}
+.book-button:hover {
+    background-color: rgb(72, 72, 200); 
+    transform: translateY(-3px); /* lift button */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); 
+}
